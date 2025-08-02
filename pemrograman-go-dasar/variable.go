@@ -1,8 +1,8 @@
-package variable
+package learnbasic
 
 import "fmt"
 
-func LearnVariable() {
+func Variable() {
 	variableWithType()
 	variableWithoutType()
 	variableMultiple()
