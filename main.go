@@ -5,5 +5,6 @@ import learnbasic "lern-go/pemrograman-go-dasar"
 func main() {
 	// learnbasic.Variable()
 	// learnbasic.TypeData()
-	learnbasic.Constant()
+	// learnbasic.Constant()
+	learnbasic.Operator()
 }
