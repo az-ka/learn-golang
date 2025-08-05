@@ -7,5 +7,6 @@ func main() {
 	// learnbasic.TypeData()
 	// learnbasic.Constant()
 	// learnbasic.Operator()
-	learnbasic.Condition()
+	// learnbasic.Condition()
+	learnbasic.Loop()
 }
