@@ -8,5 +8,6 @@ func main() {
 	// learnbasic.Constant()
 	// learnbasic.Operator()
 	// learnbasic.Condition()
-	learnbasic.Loop()
+	// learnbasic.Loop()
+	learnbasic.Array()
 }
