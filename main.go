@@ -9,5 +9,6 @@ func main() {
 	// learnbasic.Operator()
 	// learnbasic.Condition()
 	// learnbasic.Loop()
-	learnbasic.Array()
+	// learnbasic.Array()
+	learnbasic.Slice()
 }
